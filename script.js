@@ -1,7 +1,7 @@
 // --- CONFIGURAÇÃO INICIAL ---
 
 // Chave da API do OpenWeatherMap.
-const OPENWEATHER_API_KEY = 'a8fa11182eb49e859b2fb8a310084290'; 
+const OPENWEATHER_API_KEY = 'CHAVE-API'; 
 
 // --- VARIÁVEIS GLOBAIS DE ESTADO ---
 
@@ -416,4 +416,5 @@ async function refreshWeatherData() {
         // apenas logamos no console, não incomodamos o usuário com um alerta.
         console.error("Erro ao auto-atualizar clima:", error);
     }
+
 }
