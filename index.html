@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta CEP e Clima</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-default">
+
+    <div class="container">
+        
+        <a id="weather-current" href="#forecast-section">
+            </a>
+
+        <section class="consultas">
+            <h1>Consultas</h1>
+            <input type="text" id="cepInput" placeholder="Digite o CEP (só números)" maxlength="8">
+            <div class="buttons">
+                <button id="clear">Limpar</button>
+            </div>
+        </section>
+        
+        <section class="resultados">
+            <h1>Resultados CEP</h1>
+            <table>
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>CEP</th>
+                        <th>Logradouro</th>
+                        <th>Bairro</th>
+                        <th>Localidade</th>
+                        <th>UF</th>
+                        <th>DDD</th>
+                    </tr>
+                </thead>
+                <tbody id="resultadosTabela">
+                    <tr>
+                        <td>1</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>-</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="forecast-section">
+            <h1>Previsão para os Próximos Dias</h1>
+            <div id="forecast-container">
+                </div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
